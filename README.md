@@ -6,7 +6,7 @@ Better-Drives-Interchange by Victoria Chu is the open repo for the Pono Intercha
 This project merges **AI-driven clean-tech infrastructure** with **"Inventing Driving"** — a kinetic, physics-based methodology that treats human drivers as an active cognitive optimization layer in urban transit systems. By applying conscious momentum management, drivers can reduce fuel consumption, component wear, and traffic friction while improving safety and efficiency.
 ### Core Components
 **1. Pono Interchange**  
-A collaborative nonprofit digital platform designed to source, vet, and execute fragmented clean-tech and energy-efficiency ideas. It uses AI to evaluate proposals, facilitate equitable equity splits for decentralized teams, match grants with municipal needs, and accelerate hyper-local microprojects (e.g., closed-loop waste-to-resource systems).
+Collaborative for profit and nonprofit digital platforms designed to source, vet, and execute fragmented clean-tech and energy-efficiency ideas. It uses AI to evaluate proposals, facilitate equitable equity splits for decentralized teams, match grants with municipal needs, and accelerate hyper-local microprojects (e.g., closed-loop waste-to-resource systems).
 **2. Better Drives Inc.**  
 A nonprofit (incorporated 2023 in Florida) evolving from real-world rideshare and transit experience into a global framework for sustainable mobility. It documents and scales "Inventing Driving" techniques proven across 700,000+ professional miles.
 ### Inventing Driving Methodology
